@@ -1,0 +1,12 @@
+FINETUNED DERMAHOOD TEST RESULTS
+Test images: 1172
+Accuracy: 0.8490
+Precision: 0.4820
+Recall: 0.8024
+Specificity: 0.8567
+F1 score: 0.6022
+ROC-AUC: 0.9077
+True negatives: 861
+False positives: 144
+False negatives: 33
+True positives: 134
