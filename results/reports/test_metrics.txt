@@ -1,0 +1,12 @@
+DERMAHOOD TEST RESULTS
+Test images: 1172
+Accuracy: 0.8447
+Precision: 0.4725
+Recall: 0.7725
+Specificity: 0.8567
+F1 score: 0.5864
+ROC-AUC: 0.8983
+True negatives: 861
+False positives: 144
+False negatives: 38
+True positives: 129
